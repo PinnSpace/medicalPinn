@@ -1,0 +1,17 @@
+eikonal solved in 11.0s (845 Jacobi its), T range 0.0..104.3 ms
+[eik lam=0.1 n=1.0 s=0] adam      0 loss=133 Ld=124.9 Le=0.8054 Ltv=0.3429
+[eik lam=0.1 n=1.0 s=0] adam   1250 loss=0.4493 Ld=0.3494 Le=0.005952 Ltv=0.4029
+[eik lam=0.1 n=1.0 s=0] adam   2500 loss=0.3376 Ld=0.237 Le=0.004314 Ltv=0.5746
+[eik lam=0.1 n=1.0 s=0] adam   3750 loss=0.2739 Ld=0.1783 Le=0.003577 Ltv=0.5984
+[eik lam=0.1 n=1.0 s=0] adam   5000 loss=0.166 Ld=0.08117 Le=0.003095 Ltv=0.5388
+[eik lam=0.1 n=1.0 s=0] adam   6250 loss=0.1299 Ld=0.0602 Le=0.002265 Ltv=0.4707
+[eik lam=0.1 n=1.0 s=0] adam   7500 loss=0.1176 Ld=0.04563 Le=0.002284 Ltv=0.4908
+[eik lam=0.1 n=1.0 s=0] adam   8750 loss=0.1086 Ld=0.04327 Le=0.001788 Ltv=0.4743
+[eik lam=0.1 n=1.0 s=0] adam  10000 loss=0.1131 Ld=0.04207 Le=0.002276 Ltv=0.4832
+[eik lam=0.1 n=1.0 s=0] adam  11250 loss=0.1051 Ld=0.04114 Le=0.00161 Ltv=0.4783
+[eik lam=0.1 n=1.0 s=0] adam  12500 loss=0.1036 Ld=0.03953 Le=0.00145 Ltv=0.4955
+[eik lam=0.1 n=1.0 s=0] adam  13750 loss=0.09939 Ld=0.03956 Le=0.001391 Ltv=0.4592
+[eik lam=0.1 n=1.0 s=0] adam  14999 loss=0.1012 Ld=0.03845 Le=0.001513 Ltv=0.4765
+lam=0.1 noise=1.0ms seed=0 | pinn: T 2.65ms V 14.3% dice 0.46 | gp: T 2.75ms V 33.8% dice 0.50 | linear: T 3.07ms V 42.1% dice 0.27
+[eik lam=0.1 n=1.0 s=1] adam      0 loss=122.1 Ld=113.5 Le=0.8561 Ltv=0.1114
+[eik lam=0.1 n=1.0 s=1] adam   1250 loss=0.3779 Ld=0.3201 Le=0.00329 Ltv=0.249

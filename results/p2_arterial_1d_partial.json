@@ -1,0 +1,90 @@
+{
+  "note": "Partial: run stopped by user after 7/12 runs; parsed from logs/p2.log",
+  "c0_true": 650.0,
+  "rows": [
+    {
+      "noise": 0.02,
+      "seed": 0.0,
+      "c0_pinn": 0.03,
+      "c0_tt": 3.62,
+      "c0_du": 5.93,
+      "p_relL2": 0.008,
+      "sbp_pinn": 0.04,
+      "sbp_tt": -4.28,
+      "sbp_du": 9.11,
+      "time_s": 206.0
+    },
+    {
+      "noise": 0.02,
+      "seed": 1.0,
+      "c0_pinn": 0.47,
+      "c0_tt": 5.02,
+      "c0_du": 1.11,
+      "p_relL2": 0.012,
+      "sbp_pinn": 0.78,
+      "sbp_tt": 7.43,
+      "sbp_du": 1.87,
+      "time_s": 309.0
+    },
+    {
+      "noise": 0.02,
+      "seed": 2.0,
+      "c0_pinn": 0.62,
+      "c0_tt": 4.08,
+      "c0_du": 0.84,
+      "p_relL2": 0.015,
+      "sbp_pinn": 0.9,
+      "sbp_tt": 6.4,
+      "sbp_du": -0.53,
+      "time_s": 400.0
+    },
+    {
+      "noise": 0.05,
+      "seed": 0.0,
+      "c0_pinn": 0.44,
+      "c0_tt": 11.55,
+      "c0_du": 15.69,
+      "p_relL2": 0.014,
+      "sbp_pinn": -0.31,
+      "sbp_tt": -13.72,
+      "sbp_du": 25.33,
+      "time_s": 473.0
+    },
+    {
+      "noise": 0.05,
+      "seed": 1.0,
+      "c0_pinn": 0.85,
+      "c0_tt": 14.02,
+      "c0_du": 3.99,
+      "p_relL2": 0.02,
+      "sbp_pinn": 1.47,
+      "sbp_tt": 21.51,
+      "sbp_du": -4.73,
+      "time_s": 385.0
+    },
+    {
+      "noise": 0.05,
+      "seed": 2.0,
+      "c0_pinn": 1.61,
+      "c0_tt": 6.89,
+      "c0_du": 1.64,
+      "p_relL2": 0.036,
+      "sbp_pinn": 2.49,
+      "sbp_tt": 11.41,
+      "sbp_du": -0.87,
+      "time_s": 332.0
+    },
+    {
+      "noise": 0.1,
+      "seed": 0.0,
+      "c0_pinn": 1.39,
+      "c0_tt": 78.09,
+      "c0_du": 13.91,
+      "p_relL2": 0.031,
+      "sbp_pinn": -1.17,
+      "sbp_tt": 159.41,
+      "sbp_du": 24.63,
+      "time_s": 431.0
+    }
+  ]
+}
